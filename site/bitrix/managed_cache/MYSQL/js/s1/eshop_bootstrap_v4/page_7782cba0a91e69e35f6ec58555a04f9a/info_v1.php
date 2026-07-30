@@ -1,0 +1,1 @@
+<?php $filesInfo = ["/bitrix/components/bitrix/advertising.banner/templates/bootstrap_v4/bxcarousel.js" => "17853360496892","/bitrix/components/bitrix/catalog.section/templates/bootstrap_v4/script.js" => "17853363175300","/bitrix/components/bitrix/catalog.item/templates/bootstrap_v4/script.js" => "178533631741670",]; ?>
